@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Tureyev Chingiz — Portfolio",
+  title: "Personal Portfolio CT",
   description: "Personal portfolio of Tureyev Chingiz, 2nd-year Computer Science student at Kozybayev University",
 };
 

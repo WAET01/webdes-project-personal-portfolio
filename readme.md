@@ -1,10 +1,10 @@
-# Personal Portfolio — Tureyev Chingiz
+# Personal Portfolio CT
 
 Final web design project for the "Introduction to Web Design" course at Manash Kozybayev North Kazakhstan University.
 
 ## Purpose
 
-The goal of this project is to build a responsive personal portfolio website that introduces me, shows my skills and study projects from Topics 1–7, and provides a simple way to get in touch.
+This is my personal portfolio for the Web Design course. It shows who I am, my skills, and the projects I made during Topics 1–7.
 
 ## Features
 
