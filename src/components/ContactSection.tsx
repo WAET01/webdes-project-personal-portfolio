@@ -75,12 +75,12 @@ export default function ContactSection() {
                   GitHub repository
                 </a>
                 <a
-                  href="#"
+                  href="https://webdes-project-personal-portfolio.vercel.app"
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-zinc-900 underline underline-offset-4 w-fit"
                 >
-                  Vercel deployment (to be added)
+                  Vercel deployment
                 </a>
               </div>
             </div>

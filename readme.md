@@ -54,7 +54,7 @@ npm run build
 
 ## Live Demo
 
-- Vercel: (to be added after deployment)
+- Vercel: https://webdes-project-personal-portfolio.vercel.app
 - GitHub: https://github.com/WAET01/webdes-project-personal-portfolio
 
 ## Author
