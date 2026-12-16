@@ -28,8 +28,8 @@ The goal of this project is to build a responsive personal portfolio website tha
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/tureyev-chingiz/portfolio.git
-cd portfolio
+git clone https://github.com/WAET01/webdes-project-personal-portfolio.git
+cd webdes-project-personal-portfolio
 ```
 
 2. Install dependencies:
