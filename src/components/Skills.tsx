@@ -11,7 +11,7 @@ export default function Skills() {
             Skills
           </h2>
           <p className="mt-2 text-sm text-zinc-600">
-            Tools and concepts from the course and my study projects.
+            Technologies I learned during the course.
           </p>
         </div>
 

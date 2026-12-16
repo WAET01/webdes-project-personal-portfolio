@@ -37,7 +37,7 @@ export default function Hero() {
         </div>
 
         <p className="text-sm sm:text-base text-zinc-600 max-w-xl mx-auto leading-relaxed">
-          I study Computer Science and build clean, responsive interfaces. This portfolio brings together my projects from the Introduction to Web Design course.
+          I'm studying Computer Science at Kozybayev University. This is my portfolio with all the projects I made during the Web Design course.
         </p>
       </div>
     </section>

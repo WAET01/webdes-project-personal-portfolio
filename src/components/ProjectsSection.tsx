@@ -25,7 +25,7 @@ export default function ProjectsSection() {
             Projects
           </h2>
           <p className="mt-2 text-sm text-zinc-600">
-            Selected exercises and layouts built during the course.
+            My exercises from the Web Design course.
           </p>
         </div>
 

@@ -35,7 +35,7 @@ export default function ContactSection() {
             Contact
           </h2>
           <p className="mt-2 text-sm text-zinc-600">
-            Leave a note if you have a question or feedback.
+            If you have any questions, write me a message.
           </p>
         </div>
 
@@ -63,7 +63,7 @@ export default function ContactSection() {
 
             <div>
               <p className="text-xs font-medium uppercase tracking-wider text-zinc-400 mb-1">
-                Links (to be added)
+                Links
               </p>
               <div className="flex flex-col gap-1 text-sm text-zinc-600">
                 <a
@@ -151,12 +151,12 @@ export default function ContactSection() {
 
             {status === "sent" && (
               <p role="status" className="text-sm text-emerald-700">
-                Message recorded locally for this demo form.
+                Message sent (demo form, no backend).
               </p>
             )}
             {status === "error" && (
               <p role="alert" className="text-sm text-rose-700">
-                Please enter a valid name, email address, and message.
+                Please fill in all fields correctly.
               </p>
             )}
           </form>

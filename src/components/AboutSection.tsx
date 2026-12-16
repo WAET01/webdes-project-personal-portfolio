@@ -7,7 +7,7 @@ export default function AboutSection() {
             About
           </h2>
           <p className="mt-2 text-sm text-zinc-600">
-            Background in information security and current coursework in web design.
+            A bit about me and what I'm studying.
           </p>
         </div>
 
@@ -39,10 +39,10 @@ export default function AboutSection() {
               What I Do
             </h3>
             <p className="text-sm text-zinc-600 leading-relaxed mb-4">
-              I build web interfaces using semantic HTML, CSS, TypeScript, React, Next.js, and Tailwind CSS. My background in information security helps me pay closer attention to structure, clarity, and predictable behavior.
+              I'm learning web development with HTML, CSS, React, Next.js and Tailwind. I studied information security in college before university, so I try to write clean and structured code.
             </p>
             <p className="text-sm text-zinc-600 leading-relaxed">
-              The projects below reflect exercises and layouts completed during the course across desktop, tablet, and mobile viewports.
+              Below you can see my projects from the Web Design course - they work on mobile, tablet and desktop.
             </p>
           </div>
         </div>
